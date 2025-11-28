@@ -1,0 +1,38 @@
+.container {
+  width: 100%;
+  padding: 20px;
+  height: 100vh;
+  background-color: #002d37;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+label {
+  color: #d2af94;
+}
+
+.hi {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+p {
+  color: #d2af94;
+}
+
+.nhe {
+  width: 100%;
+  grid-column: 1/3;
+}

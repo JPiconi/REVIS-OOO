@@ -1,0 +1,21 @@
+.menu {
+  width: 100%;
+  padding: 20px;
+  border-bottom: 7px solid #000;
+  background-color: #002d37;
+}
+
+
+.menu ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+}
+
+.menu ul li a {
+  font-size: 20px;
+  text-decoration: none;
+  color: #d2af94;
+}
